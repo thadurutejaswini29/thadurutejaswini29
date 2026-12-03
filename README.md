@@ -24,6 +24,6 @@ GitHub: https://github.com/thadurutejaswini29
 LinkedIn:https://www.linkedin.com/in/thaduru-tejaswini-5a4016348/ 
 Gmail:tadurteju@gmail.com
 
-⭐ Thanks for visiting my profile!## Hi there 👋
+⭐ Thanks for visiting my profile!👋
 
 
